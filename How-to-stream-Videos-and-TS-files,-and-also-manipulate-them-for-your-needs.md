@@ -1,0 +1,36 @@
+##How to stream Videos and TS files
+___
+
+so there are two main ways to stream videos/ts files:
+
+1. [through tstools](#through-tstools) - available on ubuntu. (more recommended for TS files than the VLC)
+2. [through the VLC player](#through-vlc-playerless-recommended-for-ts-files)
+
+###Through tstools
+
+first install [tstools](https://github.com/linnovate/replay-infra/wiki/tsTools), then run the commend:
+`tsplay path/to/your/file.ts [IP]:[PORT]`
+
+if you want to play it in loop, you can add `-loop` to the command, and then the tsplay will stream the file in loop until you stop it.
+___
+
+###Through VLC player(less recommended for TS files)
+
+1. Install VLC player to your computer.
+2. open VLC.
+3. click on toolbar Media->Stream.
+4. click on file tab->Add->(Add your file).
+5. click Stream->Next.
+6. on the list choose UDP(legacy) and click Add.
+7. enter the Address (can be ip or dns).
+8. choose port.
+9. click Next.
+10. choose your type of file and click next.
+11. click stream.
+
+now you stream file broadcast, you can control it like any movie with the stop and play buttons.
+
+___
+
+##m
+
