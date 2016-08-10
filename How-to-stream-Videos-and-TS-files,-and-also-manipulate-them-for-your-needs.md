@@ -32,5 +32,27 @@ now you stream file broadcast, you can control it like any movie with the stop a
 
 ___
 
-##m
+##manipulate files with ffmpeg
 
+The ffmpeg command line can do lot of stuff, for our needs i will explain how:
+1. [record stream as is to the file system](#record-stream).
+2. extract metadata from video(file system/stream broadcast)
+3. convert ts file to mp4 format and opposite.
+4. make shorter video from ts/mp4 file.
+
+Dont forget install [ffmpeg](https://trac.ffmpeg.org/wiki/CompilationGuide/Ubuntu)!
+
+___
+
+###Record stream
+
+run the command `ffmpeg -i udp://[IP]:[PORT] -c copy /path/to/your/output/file`
+
+**notice** that the address 
+you can add the option `-y` and it will override if the file already exist.
+
+___
+
+###Extract metadata
+
+run the command 
