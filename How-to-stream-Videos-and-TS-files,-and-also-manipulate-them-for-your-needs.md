@@ -48,11 +48,24 @@ ___
 
 run the command `ffmpeg -i udp://[IP]:[PORT] -c copy /path/to/your/output/file`
 
-**notice** that the address 
+**notice** that the address with the prefix *udp://*  
 you can add the option `-y` and it will override if the file already exist.
+
+> **more of ffmpeg:** you can see that there is `-i` option and `-c`, 
+ 
+> `-i` is the input option, it define the input stream/file you.
+> `-c` is the codec definition and you can see it set to copy.  
+
+
 
 ___
 
 ###Extract metadata
 
-run the command 
+run the command `ffmpeg -i /path/to/your/file -c copy -map data-re -f data /path/to/your/output/file`
+
+**notice** that if you dont map the video it wont work.
+
+> **more of ffmpeg:** you can see the `-map` option and the `-f` option,
+
+> `-map` is mapping option, every TS file made from many transport streams, that means that 
